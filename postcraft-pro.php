@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       PostCraft Pro
- * Plugin URI:        https://github.com/YOUR_USERNAME/postcraft-pro
+ * Plugin URI:        https://github.com/RhinoWaffles/postcraft-pro
  * Description:       Custom Post Type and custom fields generator. Create CPTs and SCF field groups from templates or AI-powered descriptions.
  * Version:           3.4.0
  * Requires at least: 6.0
@@ -35,7 +35,7 @@ require_once PCP_PLUGIN_DIR . 'includes/csv-importer.php';
 require_once PCP_PLUGIN_DIR . 'admin/admin-page.php';
 
 // Plugin Update Checker (YahnisElsts v5.x).
-// TODO: Replace YOUR_USERNAME with your actual GitHub username.
+// TODO: Replace RhinoWaffles with your actual GitHub username.
 $pcp_update_checker_path = PCP_PLUGIN_DIR . 'vendor/plugin-update-checker/plugin-update-checker.php';
 if ( file_exists( $pcp_update_checker_path ) ) {
 	require_once $pcp_update_checker_path;
